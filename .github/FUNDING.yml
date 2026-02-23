@@ -10,5 +10,4 @@ github: [DebuggingMax]
 # issuehunt: # Replace with a single IssueHunt username
 # lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name
 # polar: # Replace with a single Polar username
-custom: # Replace with up to 4 custom sponsorship URLs
-  - https://github.com/DebuggingMax/mcp-server-github#enterprise
+custom: ['https://github.com/sponsors/DebuggingMax']
